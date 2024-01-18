@@ -3,7 +3,7 @@
 * Laser power: 40 watts electrical input, 5 watts optical output
 * Make sure the laser protective cover is in place if not wearing filtering eyeware.
 * Fixed focus, but need to setup the distance from the end of the laser protective cover to the engraving is 2.0 mm.  
-  (use 3D printed spacer)
+  (use 3D printed spacer and an M-5 hex wrench)
 
 
 
